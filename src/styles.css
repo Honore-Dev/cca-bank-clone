@@ -1,1 +1,14 @@
-/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+@theme {
+  --color-cca-purple: #5B2A86;
+  --color-cca-purple-light: #7b45c9;
+  --color-cca-orange: #F29A38;
+  --color-cca-gold: #EDC04F;
+  --color-cca-red: #c00000;
+  --font-sans: "Montserrat", sans-serif;
+}
+
+html {
+  scroll-behavior:smooth;
+}

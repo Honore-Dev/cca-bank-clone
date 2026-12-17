@@ -1,0 +1,36 @@
+<section class="overflow-hidden bg-cca-purple py-20 text-white">
+  <div class="mx-auto grid max-w-6xl items-center gap-14 px-6 md:grid-cols-2">
+
+    <div class="relative mx-auto w-full max-w-md">
+      <div class="absolute left-6 top-4 h-full w-full rotate-3 rounded-2xl bg-gray-300"></div>
+      <div class="absolute left-3 top-2 h-full w-full rotate-1 rounded-2xl bg-gray-200"></div>
+      <article class="relative rounded-2xl bg-white p-8 text-gray-600 shadow-xl">
+        <span class="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-cca-orange text-2xl text-white">📊</span>
+        <h3 class="text-xl font-extrabold text-cca-orange">CCA INSIGHT | Janvier 2026</h3>
+        <p class="mt-3 text-sm">This new issue offers you an immersion into the world of CCA Bank, through a recap of the year's highlights.</p>
+        <div class="mt-10 flex items-center justify-between text-sm text-gray-400">
+          <span>Edition January 2026</span>
+          <span class="flex h-9 w-9 items-center justify-center rounded-full bg-cca-orange text-white">›</span>
+        </div>
+      </article>
+    </div>
+
+    <div>
+      <h2 class="flex items-center gap-3 text-4xl font-extrabold">
+        <span class="h-1 w-6 bg-cca-orange"></span> CCA <span class="text-cca-orange">Insight</span>
+      </h2>
+      <p class="mt-6 text-lg leading-relaxed">
+        Discover our exclusive collection of magazines dedicated to financial news, market trends, and investment advice. Stay informed with our expert analysis and in-depth reports.
+      </p>
+      <ul class="mt-6 space-y-3">
+        @for (p of points; track p) {
+          <li class="flex items-center gap-3"><span class="h-3 w-3 rounded-full bg-cca-orange"></span>{{ p }}</li>
+        }
+      </ul>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a class="cursor-pointer rounded bg-cca-orange px-6 py-3 font-semibold text-white hover:opacity-90">Discover our magazines</a>
+        <a class="cursor-pointer rounded border border-white/60 px-6 py-3 font-semibold hover:bg-white/10">Subscribe for free</a>
+      </div>
+    </div>
+  </div>
+</section>

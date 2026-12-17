@@ -1,0 +1,19 @@
+<section class="flex min-h-[460px] items-center bg-cca-purple bg-cover bg-center"
+         style="background-image: url('/images/women-banking.jpg')">
+  <div class="mx-auto w-full max-w-6xl px-6">
+    <div class="max-w-sm bg-white/75 p-8 backdrop-blur-sm">
+      <h2 class="text-2xl font-extrabold text-cca-purple">WOMEN BANKING</h2>
+      <div class="mt-2 h-1 w-14 bg-cca-orange"></div>
+      <p class="mt-4 text-sm text-gray-700">Program aimed at facilitating access to financial products and services for women</p>
+      <p class="mt-5 font-semibold text-cca-orange">CCA First Lady</p>
+      <ul class="mt-3 space-y-2">
+        @for (a of accounts; track a) {
+          <li class="flex items-center gap-3 text-sm font-bold text-cca-purple">
+            <span class="flex h-5 w-5 items-center justify-center rounded-full bg-cca-purple-light/30 text-xs">›</span>{{ a }}
+          </li>
+        }
+      </ul>
+      <a class="mt-6 inline-block cursor-pointer rounded bg-cca-purple px-5 py-2 text-sm font-medium text-white hover:bg-cca-purple-light">Learn More</a>
+    </div>
+  </div>
+</section>

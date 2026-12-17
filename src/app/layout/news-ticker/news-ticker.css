@@ -1,0 +1,8 @@
+.ticker-track {
+  width: max-content;
+  animation: defile 40s linear infinite;
+}
+@keyframes defile {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}

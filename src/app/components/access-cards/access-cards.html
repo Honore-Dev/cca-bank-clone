@@ -1,0 +1,23 @@
+<section class="relative z-10 mx-auto -mt-24 max-w-6xl px-6">
+  <div class="grid gap-6 md:grid-cols-3">
+    @for (c of cards; track c.title) {
+      <article class="overflow-hidden rounded-xl bg-white shadow-xl transition hover:-translate-y-2">
+
+        <div class="flex h-40 flex-col items-center justify-center gap-3 text-white"
+             [class]="c.color"
+             [class.pattern]="c.pattern">
+          <span class="text-4xl">{{ c.icon }}</span>
+          <h3 class="text-xl font-extrabold tracking-wide">{{ c.title }}</h3>
+        </div>
+
+        <div class="flex flex-col items-center gap-6 p-8 text-center text-gray-700">
+          <p class="text-sm leading-relaxed">{{ c.text }}</p>
+          <a [routerLink]="c.link"
+             class="rounded-full bg-cca-purple-light px-6 py-2 text-sm font-medium text-white hover:bg-cca-purple">
+            Access information
+          </a>
+        </div>
+      </article>
+    }
+  </div>
+</section>

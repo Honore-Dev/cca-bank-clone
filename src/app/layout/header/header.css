@@ -1,0 +1,6 @@
+.zigzag {
+  height: 28px;
+  background-image: url('/images/pattern-orange.png');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}

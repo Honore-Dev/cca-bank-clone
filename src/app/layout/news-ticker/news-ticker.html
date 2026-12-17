@@ -1,0 +1,9 @@
+<div class="flex h-8 items-center overflow-hidden bg-cca-red text-xs text-white">
+  <div class="flex h-full shrink-0 items-center bg-black px-3 font-bold">NEWS</div>
+  <div class="flex-1 overflow-hidden">
+    <div class="ticker-track flex whitespace-nowrap">
+      @for (n of news; track $index) { <span class="mx-8">{{ n }}</span> }
+      @for (n of news; track $index) { <span class="mx-8">{{ n }}</span> }
+    </div>
+  </div>
+</div>
